@@ -1,0 +1,4 @@
+com\mycompany\app\App.class
+com\mycompany\app\model\Accounts.class
+com\mycompany\app\dao\AccountDao.class
+com\mycompany\app\util\DBConnection.class
